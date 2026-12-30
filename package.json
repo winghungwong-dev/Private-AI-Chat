@@ -1,0 +1,13 @@
+{
+  "name": "private-ai-chat",
+  "version": "1.0.0",
+  "description": "Private AI — Google Gemini-style Multi-LLM Chat Web App with Voice Input, Camera Capture, Custom Logo, and Hardened Local CORS Proxy",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/security.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
